@@ -1,3 +1,6 @@
+
+
+
 /*
  * Copyright (c) 2021 Cole Smith
  *
@@ -16,7 +19,7 @@
 #define F_L 2
 #define MOD_L 3
 
-{
+/ {
 	keymap {
 		compatible = "zmk,keymap";
 		
